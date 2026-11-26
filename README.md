@@ -12,7 +12,7 @@ One secret logbook entry, written as if by a household appliance living a double
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (143 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (144 characters, one line, deterministic).
 
 ---
 
